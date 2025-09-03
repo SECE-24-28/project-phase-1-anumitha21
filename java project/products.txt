@@ -1,0 +1,5 @@
+1,Smartphone,14999.0
+2,Laptop,45999.0
+3,Wireless Headphones,2999.0
+4,Smartwatch,7999.0
+5,Gaming Console,25999.0
